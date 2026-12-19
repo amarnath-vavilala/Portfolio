@@ -23,7 +23,7 @@ export type SkillCategory = {
   }[];
 };
 
-export type ProjectVisualTheme = 'signal' | 'pipeline' | 'cinematch' | 'scheduler';
+export type ProjectVisualTheme = 'signal' | 'pipeline' | 'orbit' | 'scheduler';
 
 export type ProjectItem = {
   id: string;

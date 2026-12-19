@@ -42,7 +42,7 @@ export const TIMELINE_DATA: TimelineItem[] = [
     organization: 'Independent Software Development',
     type: 'project',
     description:
-      'Developed the CPU Pipeline & Hazard Visualizer (5-stage MIPS), Aging Quantum Affinity Scheduler (multi-CPU OS simulator), and CineMatch (Random Forest recommender).',
+      'Developed the CPU Pipeline & Hazard Visualizer (5-stage MIPS), Aging Quantum Affinity Scheduler (multi-CPU OS simulator), and Orbit: AI Travel Companion (Gemini AI assistant).',
     tags: ['MIPS Pipeline', 'OS Scheduling', 'Random Forest', 'TypeScript'],
   },
   {

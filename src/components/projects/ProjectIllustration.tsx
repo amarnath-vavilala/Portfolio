@@ -70,25 +70,25 @@ export function ProjectIllustration({ theme }: ProjectIllustrationProps) {
     );
   }
 
-  if (theme === 'cinematch') {
+  if (theme === 'orbit') {
     return (
       <div className="relative h-48 w-full overflow-hidden rounded-t-2xl bg-gradient-to-br from-[#0a0c1d] via-[#13122b] to-[#1a1438] border-b border-slate-800/80 p-5 flex flex-col justify-between">
         <div className="flex items-center justify-between text-[11px] font-mono text-purple-300/90">
-          <span>ML // RANDOM_FOREST</span>
+          <span>AI // ORBIT_SCAN</span>
           <span className="px-2 py-0.5 rounded bg-purple-500/10 border border-purple-400/20">
-            ENSEMBLE
+            GEMINI_AI
           </span>
         </div>
         <div className="space-y-2.5 my-auto" aria-hidden="true">
           {[
-            { label: 'Feature Vector A', width: '88%', color: 'from-purple-500 to-blue-400' },
-            { label: 'Feature Vector B', width: '74%', color: 'from-blue-500 to-cyan-400' },
-            { label: 'Feature Vector C', width: '62%', color: 'from-indigo-500 to-purple-400' },
+            { label: 'Itinerary & Cost Breakdown', width: '90%', color: 'from-purple-500 to-blue-400' },
+            { label: 'Local Safety & Customs', width: '78%', color: 'from-blue-500 to-cyan-400' },
+            { label: 'Regional Voice Translator', width: '68%', color: 'from-indigo-500 to-purple-400' },
           ].map((row) => (
             <div key={row.label} className="space-y-1">
               <div className="flex justify-between text-[10px] font-mono text-slate-400">
                 <span>{row.label}</span>
-                <span>score</span>
+                <span>active</span>
               </div>
               <div className="h-2 rounded-full bg-slate-900/90 overflow-hidden">
                 <div
@@ -100,8 +100,8 @@ export function ProjectIllustration({ theme }: ProjectIllustrationProps) {
           ))}
         </div>
         <div className="flex items-center justify-between text-[11px] font-mono text-slate-500">
-          <span>SCIKIT-LEARN</span>
-          <span>TOP-K MATCHES</span>
+          <span>@GOOGLE/GENAI</span>
+          <span>GLOBAL PLANNER</span>
         </div>
       </div>
     );

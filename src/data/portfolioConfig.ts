@@ -94,19 +94,19 @@ export const PROJECT_LINKS: Record<
   }
 > = {
   'signal-lost': {
-    githubUrl: '',
+    githubUrl: 'https://github.com/amarnath-vavilala/Signal-Lost-Game',
     liveDemoUrl: '',
   },
   'cpu-pipeline-visualizer': {
-    githubUrl: '',
+    githubUrl: 'https://github.com/amarnath-vavilala/CPU-Pipeline-and-Hazard-Visualizer',
     liveDemoUrl: '',
   },
-  cinematch: {
-    githubUrl: '',
+  'orbit-ai-travel-companion': {
+    githubUrl: 'https://github.com/amarnath-vavilala/Orbit-AI-Travel-Companion',
     liveDemoUrl: '',
   },
   'aging-quantum-affinity-scheduler': {
-    githubUrl: '',
+    githubUrl: 'https://github.com/amarnath-vavilala/Aging-Quantum-Affinity-Scheduler-AQAS-V2-',
     liveDemoUrl: '',
   },
 };
