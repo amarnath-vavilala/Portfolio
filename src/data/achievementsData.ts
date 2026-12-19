@@ -2,19 +2,18 @@ import type { AchievementItem } from '../types/portfolio';
 
 /**
  * Editable Achievements & Certifications.
- * Update placeholder entries with your verified certificates, dates, and credential URLs.
+ * Add dates or credential URLs in credentialUrl whenever available.
  */
 export const ACHIEVEMENTS_DATA: AchievementItem[] = [
   {
     id: 'reddit-hackathon',
     title: 'Reddit Hackathon — SIGNAL LOST',
     issuer: 'Reddit Developer Platform Hackathon',
-    date: '[Month Year]',
+    date: 'Hackathon Build',
     category: 'Hackathon',
     description:
       'Built and shipped SIGNAL LOST, an interactive daily cryptography and decoding game featuring progression, achievements, and leaderboards.',
     credentialUrl: '',
-    isPlaceholder: true,
   },
   {
     id: 'systems-engineering-portfolio',
@@ -27,36 +26,33 @@ export const ACHIEVEMENTS_DATA: AchievementItem[] = [
     credentialUrl: '',
   },
   {
-    id: 'ml-certification-placeholder',
-    title: '[Machine Learning / AI Certification Title]',
-    issuer: '[Issuing Organization — e.g., Coursera / Stanford / Google]',
-    date: '[Month Year]',
+    id: 'coursera-advanced-java',
+    title: 'Advanced Java Programming',
+    issuer: 'Coursera',
+    date: 'Certified',
     category: 'Certification',
     description:
-      'Placeholder for your verified AI/ML certification. Update title, issuer, date, and credential link in src/data/achievementsData.ts.',
+      'Completed Coursera certification covering advanced Java programming concepts and object-oriented software development.',
     credentialUrl: '',
-    isPlaceholder: true,
   },
   {
-    id: 'fullstack-coursework-placeholder',
-    title: '[Full-Stack Development / Data Structures Course]',
-    issuer: '[University or Platform Name]',
-    date: '[Month Year]',
+    id: 'mongodb-certificate',
+    title: 'MongoDB Certification',
+    issuer: 'MongoDB',
+    date: 'Certified',
+    category: 'Certification',
+    description:
+      'Earned certification in MongoDB NoSQL database fundamentals, document modeling, and querying.',
+    credentialUrl: '',
+  },
+  {
+    id: 'html-css-bootcamp',
+    title: 'HTML & CSS Bootcamp',
+    issuer: 'Web Development Bootcamp',
+    date: 'Certified',
     category: 'Coursework',
     description:
-      'Placeholder for verified coursework or specialization. Update with your completed course details and certificate URL.',
+      'Completed an intensive HTML and CSS bootcamp focused on semantic markup, responsive layouts, and modern web styling.',
     credentialUrl: '',
-    isPlaceholder: true,
-  },
-  {
-    id: 'academic-achievement-placeholder',
-    title: '[Academic Honor / Dean’s List / Competition Rank]',
-    issuer: '[Your University / Competition Name]',
-    date: '[Year]',
-    category: 'Academic',
-    description:
-      'Placeholder for verified academic recognition, coding contest rank, or scholarship. Replace or remove if not applicable.',
-    credentialUrl: '',
-    isPlaceholder: true,
   },
 ];
