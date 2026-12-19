@@ -45,7 +45,7 @@ export type TimelineItem = {
   period: string;
   title: string;
   organization: string;
-  type: 'education' | 'specialization' | 'project' | 'hackathon' | 'milestone';
+  type: 'education' | 'internship' | 'specialization' | 'project' | 'hackathon' | 'milestone';
   description: string;
   tags: string[];
   isPlaceholder?: boolean;

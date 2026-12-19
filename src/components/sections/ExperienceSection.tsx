@@ -1,11 +1,12 @@
 import { motion } from 'framer-motion';
-import { Award, BookOpen, Code2, Cpu, Sparkles } from 'lucide-react';
+import { Award, BookOpen, Code2, Cpu, Radio, Sparkles } from 'lucide-react';
 import { TIMELINE_DATA } from '../../data/timelineData';
 import type { TimelineItem } from '../../types/portfolio';
 import { SectionWrapper } from '../ui/SectionWrapper';
 
 const iconMap: Record<TimelineItem['type'], typeof BookOpen> = {
   education: BookOpen,
+  internship: Radio,
   specialization: Sparkles,
   project: Cpu,
   hackathon: Award,

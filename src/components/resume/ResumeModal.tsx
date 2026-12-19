@@ -82,6 +82,7 @@ export function ResumeModal({ open, onClose }: ResumeModalProps) {
   );
 
   const timelineHighlights = TIMELINE_DATA.filter((item) => !item.isPlaceholder);
+  const experienceItems = TIMELINE_DATA.filter((item) => item.type === 'internship');
 
   return (
     <AnimatePresence>
@@ -308,6 +309,28 @@ export function ResumeModal({ open, onClose }: ResumeModalProps) {
 
                     <section>
                       <h2 className="text-[11px] font-bold uppercase tracking-widest text-slate-950 border-b border-slate-400 pb-0.5 mb-1.5">
+                        Experience
+                      </h2>
+                      <div className="space-y-2">
+                        {experienceItems.map((exp) => (
+                          <div key={exp.id}>
+                            <div className="flex justify-between gap-2 font-semibold text-slate-950">
+                              <span>
+                                {exp.title}{' '}
+                                <span className="font-normal text-slate-700">
+                                  | {exp.organization}
+                                </span>
+                              </span>
+                              <span className="font-normal text-slate-700">{exp.period}</span>
+                            </div>
+                            <p className="text-slate-800 mt-0.5">{exp.description}</p>
+                          </div>
+                        ))}
+                      </div>
+                    </section>
+
+                    <section>
+                      <h2 className="text-[11px] font-bold uppercase tracking-widest text-slate-950 border-b border-slate-400 pb-0.5 mb-1.5">
                         Technical Projects
                       </h2>
                       <div className="space-y-2.5">
@@ -389,6 +412,28 @@ export function ResumeModal({ open, onClose }: ResumeModalProps) {
                             <span className="text-slate-700">
                               {category.skills.map((s) => s.name).join(' · ')}
                             </span>
+                          </div>
+                        ))}
+                      </div>
+                    </section>
+
+                    <section>
+                      <h2 className="text-xs font-bold uppercase tracking-wider text-blue-900 border-b border-blue-200 pb-1 mb-1.5">
+                        Research Experience
+                      </h2>
+                      <div className="space-y-2">
+                        {experienceItems.map((exp) => (
+                          <div key={exp.id}>
+                            <div className="flex justify-between gap-2 font-semibold text-slate-950">
+                              <span>
+                                {exp.title}{' '}
+                                <span className="font-normal text-blue-800">
+                                  — {exp.organization}
+                                </span>
+                              </span>
+                              <span className="text-xs font-normal text-slate-600">{exp.period}</span>
+                            </div>
+                            <p className="text-slate-700 mt-0.5">{exp.description}</p>
                           </div>
                         ))}
                       </div>
@@ -526,6 +571,23 @@ export function ResumeModal({ open, onClose }: ResumeModalProps) {
                           Profile
                         </h2>
                         <p className="text-slate-700 text-[12px]">{about.lead}</p>
+                      </section>
+
+                      <section>
+                        <h2 className="text-[11px] font-bold uppercase tracking-wider text-slate-900 border-b border-slate-300 pb-0.5 mb-1.5">
+                          Experience
+                        </h2>
+                        <div className="space-y-1.5 text-[11.5px]">
+                          {experienceItems.map((exp) => (
+                            <div key={exp.id}>
+                              <div className="flex justify-between gap-1 font-semibold text-slate-950">
+                                <span>{exp.title}</span>
+                                <span className="font-normal text-slate-600">{exp.period}</span>
+                              </div>
+                              <p className="text-slate-700">{exp.description}</p>
+                            </div>
+                          ))}
+                        </div>
                       </section>
 
                       <section>

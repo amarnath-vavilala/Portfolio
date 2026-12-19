@@ -16,6 +16,17 @@ export const TIMELINE_DATA: TimelineItem[] = [
     tags: ['Computer Science', 'DSA', 'OS & Architecture', 'Databases'],
   },
   {
+    id: 'drone-communications-internship',
+    period: '2 Months',
+    title: 'Research Intern — Drone Communications',
+    organization: '[Organization / Research Lab Name]',
+    type: 'internship',
+    description:
+      'Completed a 2-month research internship focused on drone communications.',
+    tags: ['Research Internship', 'Drone Communications'],
+    isPlaceholder: true,
+  },
+  {
     id: 'aiml-specialization',
     period: 'Specialization Track',
     title: 'Artificial Intelligence & Machine Learning',
