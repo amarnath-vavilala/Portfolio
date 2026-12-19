@@ -22,9 +22,9 @@ export const PORTFOLIO_CONFIG: PortfolioConfig = {
     ],
     heroDescription:
       'Computer Science student specializing in Artificial Intelligence and Machine Learning. I design and build practical software systems—from predictive ML pipelines and interactive web apps to low-level architecture visualizers.',
-    location: '[Your City, Country]',
+    location: 'Mangalagiri, Guntur District, Andhra Pradesh, India',
     availabilityStatus: 'Open to Internships & Collaborations',
-    email: '[your.email@example.com]',
+    email: 'amarnathvavilala71@gmail.com',
     githubUsername: 'amarnath-vavilala',
     githubUrl: 'https://github.com/amarnath-vavilala',
     linkedinUrl: 'https://www.linkedin.com/in/shanmukha-gowri-amarnath-vavilala-47700533b/',
@@ -39,10 +39,10 @@ export const PORTFOLIO_CONFIG: PortfolioConfig = {
       'I enjoy breaking down ambiguous problems into structured, testable components. Through hackathons and collaborative engineering projects, I continuously refine my craft—learning new architectures, writing maintainable TypeScript and Python, and bridging theoretical computer science with practical software.',
     ],
     education: {
-      degree: 'B.S. / B.Tech in Computer Science',
+      degree: 'B.Tech in Computer Science & Engineering',
       specialization: 'Specialization in Artificial Intelligence & Machine Learning',
-      institution: '[Your University / College Name]',
-      period: '[Start Year – Expected Graduation Year]',
+      institution: 'SRM University AP',
+      period: '2024 – 2028',
       focusAreas: [
         'Machine Learning & Data Modeling',
         'Data Structures & Algorithms',

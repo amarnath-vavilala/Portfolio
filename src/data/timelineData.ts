@@ -7,14 +7,13 @@ import type { TimelineItem } from '../types/portfolio';
 export const TIMELINE_DATA: TimelineItem[] = [
   {
     id: 'cs-education',
-    period: '[Start Year – Present]',
-    title: 'B.S. / B.Tech in Computer Science',
-    organization: '[Your University / College Name]',
+    period: '2024 – 2028',
+    title: 'B.Tech in Computer Science & Engineering (AI & ML)',
+    organization: 'SRM University AP',
     type: 'education',
     description:
       'Building a strong foundation in algorithms, data structures, computer architecture, operating systems, and database management systems.',
     tags: ['Computer Science', 'DSA', 'OS & Architecture', 'Databases'],
-    isPlaceholder: true,
   },
   {
     id: 'aiml-specialization',
